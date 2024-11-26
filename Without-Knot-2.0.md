@@ -1,4 +1,3 @@
-# Without Knot 2.0
 ## Hello Everyone!
 ## This Blender 4.0 Plugin based on 3D Bezier Curve
 ## Support all type of Handle Types.
@@ -17,3 +16,5 @@
 
 # Setback
 * Sometime the result is not accurate, 
+
+* @Pankaj B.
