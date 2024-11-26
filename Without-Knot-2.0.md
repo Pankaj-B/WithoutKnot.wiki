@@ -16,5 +16,3 @@
 
 # Setback
 * Sometime the result is not accurate, 
-
-* @Pankaj B.
